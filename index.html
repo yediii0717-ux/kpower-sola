@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101f35">
+<title>K파워솔라 | 태양광 시공 상담</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; color: #14253a; background: #f5f7f9; font: 1rem/1.5 Inter, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+main { max-width: 1080px; margin: auto; padding: clamp(16px,5vw,64px) 20px; }
+header { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 36px; padding: clamp(32px,6vw,70px); background: linear-gradient(115deg,#10253c,#111d30); color: white; border-radius: 20px; }
+.logo { width: 100%; max-width: 330px; justify-self: center; }
+h1 { margin: 0; font-size: 1.2rem; }
+.number { margin: .3rem 0 1.35rem; font-size: clamp(2.1rem,4.7vw,3.5rem); font-weight: 750; line-height: 1.2; letter-spacing: -.055em; }
+.call { display: inline-grid; place-items: center; background: #ffca43; color: #142337; font-weight: 750; text-decoration: none; border-radius: 9px; min-height: 52px; padding: 0 36px; }
+.call:hover { background: #ffda78; }
+.call:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+section { margin-top: clamp(32px,5vw,56px); }
+h2 { font-size: 1.55rem; letter-spacing: -.05em; margin: 0 0 16px; }
+.coverage { margin: -10px 0 18px; font-weight: 650; color: #355571; }
+.gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+figure { background: white; border: 1px solid #dce2e7; border-radius: 12px; margin: 0; overflow: hidden; }
+figure img { display: block; width: 100%; aspect-ratio: 1.9; object-fit: cover; }
+figcaption { padding: 14px 16px; display: grid; gap: 4px; }
+figcaption span { color: #4e6377; white-space: nowrap; }
+.credit { color: #516171; font-size: .875rem; margin-top: 12px; }
+@media (max-width: 650px) {
+ header { grid-template-columns: 1fr; gap: 18px; text-align: center; padding: 20px 24px 28px; }
+ .logo { width: min(230px,85%); }
+ .call { width: 100%; }
+ .gallery { grid-template-columns: 1fr; }
+}
+.location { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px; border: 1px solid #dce2e7; background: white; border-radius: 12px; }
+address { font-style: normal; }
+.location a, nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; font-weight: 650; text-decoration: none; }
+.location a { background: #e2f6e9; color: #125833; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+nav a { color: #233c55; background: #e5ebf1; }
+nav a:hover,.location a:hover { text-decoration: underline; }
+
+.more-cases { margin-top: 16px; }
+.more-cases summary { cursor: pointer; width: fit-content; margin: 0 auto; padding: 12px 24px; border: 1px solid #a9b9c7; border-radius: 10px; background: white; font-weight: 650; }
+.more-cases summary:focus-visible { outline: 3px solid #335c83; outline-offset: 3px; }
+.more-cases[open] summary { margin-bottom: 16px; }
+.more-cases .show-less, .more-cases[open] .show-more { display: none; }
+.more-cases[open] .show-less { display: inline; }
+.profit { margin: clamp(32px,5vw,56px) 0 0; padding: 22px 24px; border-radius: 14px; background: #fff6dc; border: 1px solid #f2d48a; text-align: center; }
+.profit strong { display: block; font-size: clamp(1.3rem,3.6vw,1.9rem); letter-spacing: -.04em; color: #142337; }
+.profit strong em { font-style: normal; color: #d98a00; }
+.profit small { display: block; margin-top: 6px; color: #5b6b7b; font-size: .8rem; }
+.banner { display: block; margin: 0 0 20px; }
+.banner img { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<main>
+<a class="banner" href="tel:15220533" aria-label="1522-0533 무료상담 전화걸기"><img src="assets/banner.webp" width="2061" height="763" alt="K파워솔라 공장 지붕 태양광 무료상담 1522-0533"></a>
+<header>
+<img class="logo" src="assets/logo.webp" alt="K POWER SOLA">
+<div><h1>태양광 시공 상담</h1><p class="number">1522-0533</p>
+<a class="call" href="tel:15220533" aria-label="1522-0533으로 전화상담">전화상담</a></div>
+</header>
+<div class="profit"><strong>지붕 200평 · 약 100kW 설치 시<br><em>매달 약 230만원</em> 수익 창출!</strong><small>100kW 기준 예상 수익이며, 지역·일사량·계약 조건에 따라 달라질 수 있습니다.</small></div>
+<section aria-labelledby="examples">
+<h2 id="examples">태양광 시공 사례</h2>
+<p class="coverage">전국 설치 가능</p>
+<div class="gallery">
+<figure><img src="assets/paju.webp" alt="여러 동의 지붕 경사면을 따라 길게 설치한 태양광 패널"><figcaption><strong>파주 지원발전소</strong><span>293 kW · 약 586평</span></figcaption></figure>
+<figure><img src="assets/cheonan.webp" alt="천안 현장의 여러 건물 지붕에 나누어 설치한 패널"><figcaption><strong>천안 다원테크발전소</strong><span>164 kW · 약 328평</span></figcaption></figure>
+<figure><img src="assets/roof.webp" alt="청주 현장의 넓은 건물 옥상을 덮은 태양광 패널"><figcaption><strong>청주 제이발전소</strong><span>200 kW · 약 400평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/daeseong.webp" alt="파란 지붕 위 여러 구역에 설치된 태양광 패널"><figcaption><strong>칠곡 대성발전소</strong><span>295 kW · 약 590평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/jomin.webp" alt="긴 지붕을 따라 두 줄로 설치된 태양광 패널"><figcaption><strong>파주 조민발전소</strong><span>280 kW · 약 560평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/yeongujeong.webp" alt="농경지 옆 건물의 지붕을 덮은 태양광 패널"><figcaption><strong>괴산 연구정발전소</strong><span>230 kW · 약 460평</span></figcaption></figure>
+</div>
+<details class="more-cases">
+<summary><span class="show-more">시공 사례 더보기 (34건)</span><span class="show-less">추가 사례 접기</span></summary>
+<div class="gallery">
+<figure><img loading="lazy" src="assets/yeongil.webp" alt="청주 영일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 영일발전소</strong><span>143 kW · 약 286평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/sangsong.webp" alt="포항 상송발전소 지붕에 설치된 태양광 패널"><figcaption><strong>포항 상송발전소</strong><span>153 kW · 약 306평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/seongwon.webp" alt="함안 성원기공발전소 지붕에 설치된 태양광 패널"><figcaption><strong>함안 성원기공발전소</strong><span>192 kW · 약 384평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/yedam.webp" alt="천안 예담발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 예담발전소</strong><span>182 kW · 약 364평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gyeongsin.webp" alt="천안 경신발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 경신발전소</strong><span>252 kW · 약 504평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/tmc.webp" alt="함안 티엠시발전소 지붕에 설치된 태양광 패널"><figcaption><strong>함안 티엠시발전소</strong><span>200 kW · 약 400평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gaon.webp" alt="천안 가온발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 가온발전소</strong><span>142 kW · 약 284평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/sugang.webp" alt="대구 수강발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 수강발전소</strong><span>364 kW · 약 728평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/daeyeong.webp" alt="광주 대영디자인발전소 지붕에 설치된 태양광 패널"><figcaption><strong>광주 대영디자인발전소</strong><span>186 kW · 약 372평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/seojin.webp" alt="이천 서진발전소 지붕에 설치된 태양광 패널"><figcaption><strong>이천 서진발전소</strong><span>142 kW · 약 284평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/pyeonghwa.webp" alt="칠곡 평화발전소 지붕에 설치된 태양광 패널"><figcaption><strong>칠곡 평화발전소</strong><span>127 kW · 약 254평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/riri.webp" alt="경산 리리발전소 지붕에 설치된 태양광 패널"><figcaption><strong>경산 리리발전소</strong><span>130 kW · 약 260평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/dongwoo.webp" alt="충주 동우발전소 지붕에 설치된 태양광 패널"><figcaption><strong>충주 동우발전소</strong><span>257 kW · 약 514평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gail.webp" alt="음성 가일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>음성 가일발전소</strong><span>250 kW · 약 500평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/dandae.webp" alt="화성 단대발전소 지붕에 설치된 태양광 패널"><figcaption><strong>화성 단대발전소</strong><span>200 kW · 약 400평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/boram.webp" alt="청주 보람발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 보람발전소</strong><span>356 kW · 약 712평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/nomigyeong.webp" alt="김해 노미경발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김해 노미경발전소</strong><span>149 kW · 약 298평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/goryeo.webp" alt="청주 고려발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 고려발전소</strong><span>356 kW · 약 712평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gukje-health.webp" alt="아산 국제탑헬스케어발전소 지붕에 설치된 태양광 패널"><figcaption><strong>아산 국제탑헬스케어발전소</strong><span>239 kW · 약 478평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/daeseong-solar.webp" alt="대구 대성솔라발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 대성솔라발전소</strong><span>465 kW · 약 930평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/woojin.webp" alt="김해 우진기업발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김해 우진기업발전소</strong><span>174 kW · 약 348평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/thegood.webp" alt="진천 더굿도어발전소 지붕에 설치된 태양광 패널"><figcaption><strong>진천 더굿도어발전소</strong><span>209 kW · 약 418평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/hanguk-fuji.webp" alt="천안 한국후지발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 한국후지발전소</strong><span>443 kW · 약 886평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/myeongil.webp" alt="대구 명일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 명일발전소</strong><span>567 kW · 약 1134평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/kai.webp" alt="공주 케이아이발전소 지붕에 설치된 태양광 패널"><figcaption><strong>공주 케이아이발전소</strong><span>298 kW · 약 596평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/sirye.webp" alt="울산 시례한우농장발전소 지붕에 설치된 태양광 패널"><figcaption><strong>울산 시례한우농장발전소</strong><span>234 kW · 약 468평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/deokcheon.webp" alt="울산 덕천웅촌공장발전소 지붕에 설치된 태양광 패널"><figcaption><strong>울산 덕천웅촌공장발전소</strong><span>300 kW · 약 600평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gana.webp" alt="남양주 가나엔지니어링발전소 지붕에 설치된 태양광 패널"><figcaption><strong>남양주 가나엔지니어링발전소</strong><span>168 kW · 약 336평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/hana.webp" alt="구미 하나발전소 지붕에 설치된 태양광 패널"><figcaption><strong>구미 하나발전소</strong><span>212 kW · 약 424평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/hwasin.webp" alt="창원 화신정밀발전소 지붕에 설치된 태양광 패널"><figcaption><strong>창원 화신정밀발전소</strong><span>373 kW · 약 746평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gukje-lifra.webp" alt="천안 국제리프라텍발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 국제리프라텍발전소</strong><span>500 kW · 약 1000평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/saessak.webp" alt="이천 새싹발전소 지붕에 설치된 태양광 패널"><figcaption><strong>이천 새싹발전소</strong><span>287 kW · 약 574평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/jeongho.webp" alt="구미 정호발전소 지붕에 설치된 태양광 패널"><figcaption><strong>구미 정호발전소</strong><span>440 kW · 약 880평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/woojoo.webp" alt="김천 우주발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김천 우주발전소</strong><span>358 kW · 약 716평</span></figcaption></figure>
+</div>
+</details>
+<p class="credit">평수는 지붕형 태양광 100 kW당 약 200평을 기준으로 환산한 예상 지붕 면적입니다. 실제 면적은 현장마다 다를 수 있습니다.</p>
+<p class="credit">자료 출처 · ㈜중부발전·㈜남부발전 시공 사례집</p>
+</section>
+<section aria-labelledby="location">
+<h2 id="location">본사 위치</h2>
+<iframe title="정읍 본사 주변 지도" loading="lazy" style="width:100%;height:300px;border:0;border-radius:12px" src="https://maps.google.com/maps?q=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%95%EC%9D%8D%EC%8B%9C%20%EC%84%9C%EB%B6%80%EC%82%B0%EC%97%85%EB%8F%84%EB%A1%9C%20308&amp;hl=ko&amp;z=17&amp;output=embed"></iframe>
+<div class="location"><address>전북특별자치도 정읍시 서부산업도로 308, 301호</address>
+<a href="https://map.naver.com/p/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%95%EC%9D%8D%EC%8B%9C%20%EC%84%9C%EB%B6%80%EC%82%B0%EC%97%85%EB%8F%84%EB%A1%9C%20308" target="_blank" rel="noopener">네이버지도에서 보기</a></div>
+</section>
+<nav aria-label="공식 소셜 미디어">
+<a href="https://www.instagram.com/kpowersola/">인스타그램</a>
+<a href="https://www.facebook.com/profile.php?id=61596748763193">페이스북</a>
+<a href="https://www.youtube.com/channel/UCTL4aKojqiaVRkeD3FhfiSQ">유튜브</a>
+</nav>
+</main>
+</body>
+</html>
