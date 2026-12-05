@@ -24,6 +24,8 @@ button { margin-bottom: 12px; padding: 8px 14px; border: 1px solid #a9b9c7; bord
 <body>
 <main>
 <h1>일자별 방문 · 전화 연결 집계</h1>
+<form id="login"><input id="pw" type="password" placeholder="비밀번호" autocomplete="current-password" required style="padding:10px;border:1px solid #a9b9c7;border-radius:8px"> <button type="submit">보기</button> <span id="msg" style="color:#c0392b;font-size:.85rem"></span></form>
+<div id="board" hidden>
 <div class="cards">
  <div class="card"><b id="tv">-</b><span>누적 방문</span></div>
  <div class="card"><b id="tc">-</b><span>누적 전화 연결</span></div>
@@ -34,22 +36,31 @@ button { margin-bottom: 12px; padding: 8px 14px; border: 1px solid #a9b9c7; bord
  <thead><tr><th>날짜</th><th>방문</th><th>전화 연결</th><th>전화율</th></tr></thead>
  <tbody id="rows"><tr><td colspan="4">불러오는 중…</td></tr></tbody>
 </table>
+</div>
 <p class="note">방문: 같은 기기에서 하루 1회만 집계 · 전화 연결: 홈페이지의 전화 버튼을 누른 횟수(실제 통화 성사 여부는 아님) · 날짜는 한국시간 기준</p>
 </main>
 <script>
 const pct = (c, v) => v ? (c / v * 100).toFixed(1) + '%' : '-';
 let data = null;
-fetch('/api/track').then(r => r.json()).then(d => {
-  data = d;
-  const rows = document.getElementById('rows');
-  if (!d.ready) { rows.innerHTML = '<tr><td colspan="4">집계 저장소가 아직 연결되지 않았습니다.</td></tr>'; return; }
-  document.getElementById('tv').textContent = d.total.visit.toLocaleString();
-  document.getElementById('tc').textContent = d.total.call.toLocaleString();
-  document.getElementById('cr').textContent = pct(d.total.call, d.total.visit);
-  rows.innerHTML = d.daily.length ? d.daily.map(x =>
-    `<tr><td>${x.date}</td><td>${x.visit}</td><td>${x.call}</td><td>${pct(x.call, x.visit)}</td></tr>`).join('')
-    : '<tr><td colspan="4">아직 기록이 없습니다.</td></tr>';
-}).catch(() => { document.getElementById('rows').innerHTML = '<tr><td colspan="4">불러오기 실패</td></tr>'; });
+function load(pw) {
+  fetch('/api/track', { headers: { 'x-stats-key': pw }, cache: 'no-store' }).then(r => r.json()).then(d => {
+    if (d.auth === false) { document.getElementById('msg').textContent = '비밀번호가 틀렸습니다.'; sessionStorage.removeItem('kps_pw'); return; }
+    sessionStorage.setItem('kps_pw', pw);
+    document.getElementById('login').hidden = true;
+    document.getElementById('board').hidden = false;
+    data = d;
+    const rows = document.getElementById('rows');
+    if (!d.ready) { rows.innerHTML = '<tr><td colspan="4">집계 저장소가 아직 연결되지 않았습니다.</td></tr>'; return; }
+    document.getElementById('tv').textContent = d.total.visit.toLocaleString();
+    document.getElementById('tc').textContent = d.total.call.toLocaleString();
+    document.getElementById('cr').textContent = pct(d.total.call, d.total.visit);
+    rows.innerHTML = d.daily.length ? d.daily.map(x =>
+      `<tr><td>${x.date}</td><td>${x.visit}</td><td>${x.call}</td><td>${pct(x.call, x.visit)}</td></tr>`).join('')
+      : '<tr><td colspan="4">아직 기록이 없습니다.</td></tr>';
+  }).catch(() => { document.getElementById('msg').textContent = '불러오기 실패'; });
+}
+document.getElementById('login').onsubmit = (e) => { e.preventDefault(); load(document.getElementById('pw').value); };
+if (sessionStorage.getItem('kps_pw')) load(sessionStorage.getItem('kps_pw'));
 document.getElementById('csv').onclick = () => {
   if (!data || !data.ready) return;
   const csv = '날짜,방문,전화연결\n' + data.daily.map(x => `${x.date},${x.visit},${x.call}`).join('\n');

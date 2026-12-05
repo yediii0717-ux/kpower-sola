@@ -58,8 +58,6 @@ nav a:hover,.location a:hover { text-decoration: underline; }
 .fixed-call.top { top: 0; }
 .fixed-call.bottom { bottom: 0; padding-bottom: env(safe-area-inset-bottom); }
 body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom)); }
-.stats { margin-top: 6px; text-align: center; color: #a3afba; font-size: .75rem; }
-.stats a { color: inherit; }
 </style>
 </head>
 <body>
@@ -137,7 +135,6 @@ body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom
 <a href="https://www.youtube.com/channel/UCTL4aKojqiaVRkeD3FhfiSQ">유튜브</a>
 </nav>
 <footer class="biz">주식회사 케이파워솔라 · 사업자등록번호 869-88-03480</footer>
-<p class="stats" id="stats" hidden>누적 방문 <b id="sv">0</b> · 홈페이지 전화 연결 <b id="sc">0</b> · <a href="/stats.html">일자별 보기</a></p>
 </main>
 <a class="fixed-call bottom" href="tel:15220533" aria-label="1522-0533으로 전화 상담">📞 전화 상담 1522-0533</a>
 <script>
@@ -157,13 +154,6 @@ body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom
     var a = ev.target.closest && ev.target.closest('a[href^="tel:"]');
     if (a) send('call');
   });
-  // 하단 누적 표시
-  fetch('/api/track', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
-    if (!d.ready) return;
-    document.getElementById('sv').textContent = d.total.visit.toLocaleString();
-    document.getElementById('sc').textContent = d.total.call.toLocaleString();
-    document.getElementById('stats').hidden = false;
-  }).catch(function () {});
 })();
 </script>
 </body>

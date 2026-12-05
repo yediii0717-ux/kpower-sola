@@ -34,7 +34,10 @@ module.exports = async (req, res) => {
       return res.status(204).end();
     }
 
-    // GET: 누적 + 일자별
+    // GET: 누적 + 일자별 (비밀번호 필요)
+    const pw = process.env.STATS_PASSWORD;
+    const given = req.headers['x-stats-key'] || '';
+    if (!pw || given !== pw) return res.status(401).json({ ready: true, auth: false });
     const out = await redis([
       ['GET', 'kps:total:visit'],
       ['GET', 'kps:total:call'],
