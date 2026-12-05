@@ -24,6 +24,8 @@ figure { background: white; border: 1px solid #dce2e7; border-radius: 12px; marg
 figure img { display: block; width: 100%; aspect-ratio: 1.9; object-fit: cover; }
 figcaption { padding: 14px 16px; display: grid; gap: 4px; }
 figcaption span { color: #4e6377; white-space: nowrap; }
+figcaption .spec { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 10px; white-space: normal; }
+figcaption .earn { font-style: normal; font-weight: 750; color: #9a5b00; background: #ffe58a; border-radius: 6px; padding: 2px 8px; white-space: nowrap; font-size: .9rem; }
 .credit { color: #516171; font-size: .875rem; margin-top: 12px; }
 @media (max-width: 650px) {
  header { grid-template-columns: 1fr; gap: 18px; text-align: center; padding: 20px 24px 28px; }
@@ -74,53 +76,53 @@ body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom
 <h2 id="examples">태양광 시공 사례</h2>
 <p class="coverage">전국 설치 가능</p>
 <div class="gallery">
-<figure><img src="assets/paju.webp" alt="여러 동의 지붕 경사면을 따라 길게 설치한 태양광 패널"><figcaption><strong>파주 지원발전소</strong><span>293 kW · 약 586평</span></figcaption></figure>
-<figure><img src="assets/cheonan.webp" alt="천안 현장의 여러 건물 지붕에 나누어 설치한 패널"><figcaption><strong>천안 다원테크발전소</strong><span>164 kW · 약 328평</span></figcaption></figure>
-<figure><img src="assets/roof.webp" alt="청주 현장의 넓은 건물 옥상을 덮은 태양광 패널"><figcaption><strong>청주 제이발전소</strong><span>200 kW · 약 400평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/daeseong.webp" alt="파란 지붕 위 여러 구역에 설치된 태양광 패널"><figcaption><strong>칠곡 대성발전소</strong><span>295 kW · 약 590평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/jomin.webp" alt="긴 지붕을 따라 두 줄로 설치된 태양광 패널"><figcaption><strong>파주 조민발전소</strong><span>280 kW · 약 560평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/yeongujeong.webp" alt="농경지 옆 건물의 지붕을 덮은 태양광 패널"><figcaption><strong>괴산 연구정발전소</strong><span>230 kW · 약 460평</span></figcaption></figure>
+<figure><img src="assets/paju.webp" alt="여러 동의 지붕 경사면을 따라 길게 설치한 태양광 패널"><figcaption><strong>파주 지원발전소</strong><span class="spec"><span>293 kW · 약 586평</span><em class="earn">+ 매달 약 674만원 수익 예상</em></span></figcaption></figure>
+<figure><img src="assets/cheonan.webp" alt="천안 현장의 여러 건물 지붕에 나누어 설치한 패널"><figcaption><strong>천안 다원테크발전소</strong><span class="spec"><span>164 kW · 약 328평</span><em class="earn">+ 매달 약 377만원 수익 예상</em></span></figcaption></figure>
+<figure><img src="assets/roof.webp" alt="청주 현장의 넓은 건물 옥상을 덮은 태양광 패널"><figcaption><strong>청주 제이발전소</strong><span class="spec"><span>200 kW · 약 400평</span><em class="earn">+ 매달 약 460만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/daeseong.webp" alt="파란 지붕 위 여러 구역에 설치된 태양광 패널"><figcaption><strong>칠곡 대성발전소</strong><span class="spec"><span>295 kW · 약 590평</span><em class="earn">+ 매달 약 678만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/jomin.webp" alt="긴 지붕을 따라 두 줄로 설치된 태양광 패널"><figcaption><strong>파주 조민발전소</strong><span class="spec"><span>280 kW · 약 560평</span><em class="earn">+ 매달 약 644만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/yeongujeong.webp" alt="농경지 옆 건물의 지붕을 덮은 태양광 패널"><figcaption><strong>괴산 연구정발전소</strong><span class="spec"><span>230 kW · 약 460평</span><em class="earn">+ 매달 약 529만원 수익 예상</em></span></figcaption></figure>
 </div>
 <details class="more-cases">
 <summary><span class="show-more">시공 사례 더보기 (34건)</span><span class="show-less">추가 사례 접기</span></summary>
 <div class="gallery">
-<figure><img loading="lazy" src="assets/yeongil.webp" alt="청주 영일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 영일발전소</strong><span>143 kW · 약 286평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/sangsong.webp" alt="포항 상송발전소 지붕에 설치된 태양광 패널"><figcaption><strong>포항 상송발전소</strong><span>153 kW · 약 306평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/seongwon.webp" alt="함안 성원기공발전소 지붕에 설치된 태양광 패널"><figcaption><strong>함안 성원기공발전소</strong><span>192 kW · 약 384평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/yedam.webp" alt="천안 예담발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 예담발전소</strong><span>182 kW · 약 364평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/gyeongsin.webp" alt="천안 경신발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 경신발전소</strong><span>252 kW · 약 504평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/tmc.webp" alt="함안 티엠시발전소 지붕에 설치된 태양광 패널"><figcaption><strong>함안 티엠시발전소</strong><span>200 kW · 약 400평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/gaon.webp" alt="천안 가온발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 가온발전소</strong><span>142 kW · 약 284평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/sugang.webp" alt="대구 수강발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 수강발전소</strong><span>364 kW · 약 728평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/daeyeong.webp" alt="광주 대영디자인발전소 지붕에 설치된 태양광 패널"><figcaption><strong>광주 대영디자인발전소</strong><span>186 kW · 약 372평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/seojin.webp" alt="이천 서진발전소 지붕에 설치된 태양광 패널"><figcaption><strong>이천 서진발전소</strong><span>142 kW · 약 284평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/pyeonghwa.webp" alt="칠곡 평화발전소 지붕에 설치된 태양광 패널"><figcaption><strong>칠곡 평화발전소</strong><span>127 kW · 약 254평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/riri.webp" alt="경산 리리발전소 지붕에 설치된 태양광 패널"><figcaption><strong>경산 리리발전소</strong><span>130 kW · 약 260평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/dongwoo.webp" alt="충주 동우발전소 지붕에 설치된 태양광 패널"><figcaption><strong>충주 동우발전소</strong><span>257 kW · 약 514평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/gail.webp" alt="음성 가일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>음성 가일발전소</strong><span>250 kW · 약 500평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/dandae.webp" alt="화성 단대발전소 지붕에 설치된 태양광 패널"><figcaption><strong>화성 단대발전소</strong><span>200 kW · 약 400평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/boram.webp" alt="청주 보람발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 보람발전소</strong><span>356 kW · 약 712평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/nomigyeong.webp" alt="김해 노미경발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김해 노미경발전소</strong><span>149 kW · 약 298평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/goryeo.webp" alt="청주 고려발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 고려발전소</strong><span>356 kW · 약 712평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/gukje-health.webp" alt="아산 국제탑헬스케어발전소 지붕에 설치된 태양광 패널"><figcaption><strong>아산 국제탑헬스케어발전소</strong><span>239 kW · 약 478평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/daeseong-solar.webp" alt="대구 대성솔라발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 대성솔라발전소</strong><span>465 kW · 약 930평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/woojin.webp" alt="김해 우진기업발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김해 우진기업발전소</strong><span>174 kW · 약 348평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/thegood.webp" alt="진천 더굿도어발전소 지붕에 설치된 태양광 패널"><figcaption><strong>진천 더굿도어발전소</strong><span>209 kW · 약 418평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/hanguk-fuji.webp" alt="천안 한국후지발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 한국후지발전소</strong><span>443 kW · 약 886평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/myeongil.webp" alt="대구 명일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 명일발전소</strong><span>567 kW · 약 1134평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/kai.webp" alt="공주 케이아이발전소 지붕에 설치된 태양광 패널"><figcaption><strong>공주 케이아이발전소</strong><span>298 kW · 약 596평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/sirye.webp" alt="울산 시례한우농장발전소 지붕에 설치된 태양광 패널"><figcaption><strong>울산 시례한우농장발전소</strong><span>234 kW · 약 468평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/deokcheon.webp" alt="울산 덕천웅촌공장발전소 지붕에 설치된 태양광 패널"><figcaption><strong>울산 덕천웅촌공장발전소</strong><span>300 kW · 약 600평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/gana.webp" alt="남양주 가나엔지니어링발전소 지붕에 설치된 태양광 패널"><figcaption><strong>남양주 가나엔지니어링발전소</strong><span>168 kW · 약 336평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/hana.webp" alt="구미 하나발전소 지붕에 설치된 태양광 패널"><figcaption><strong>구미 하나발전소</strong><span>212 kW · 약 424평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/hwasin.webp" alt="창원 화신정밀발전소 지붕에 설치된 태양광 패널"><figcaption><strong>창원 화신정밀발전소</strong><span>373 kW · 약 746평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/gukje-lifra.webp" alt="천안 국제리프라텍발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 국제리프라텍발전소</strong><span>500 kW · 약 1000평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/saessak.webp" alt="이천 새싹발전소 지붕에 설치된 태양광 패널"><figcaption><strong>이천 새싹발전소</strong><span>287 kW · 약 574평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/jeongho.webp" alt="구미 정호발전소 지붕에 설치된 태양광 패널"><figcaption><strong>구미 정호발전소</strong><span>440 kW · 약 880평</span></figcaption></figure>
-<figure><img loading="lazy" src="assets/woojoo.webp" alt="김천 우주발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김천 우주발전소</strong><span>358 kW · 약 716평</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/yeongil.webp" alt="청주 영일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 영일발전소</strong><span class="spec"><span>143 kW · 약 286평</span><em class="earn">+ 매달 약 329만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/sangsong.webp" alt="포항 상송발전소 지붕에 설치된 태양광 패널"><figcaption><strong>포항 상송발전소</strong><span class="spec"><span>153 kW · 약 306평</span><em class="earn">+ 매달 약 352만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/seongwon.webp" alt="함안 성원기공발전소 지붕에 설치된 태양광 패널"><figcaption><strong>함안 성원기공발전소</strong><span class="spec"><span>192 kW · 약 384평</span><em class="earn">+ 매달 약 442만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/yedam.webp" alt="천안 예담발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 예담발전소</strong><span class="spec"><span>182 kW · 약 364평</span><em class="earn">+ 매달 약 419만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gyeongsin.webp" alt="천안 경신발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 경신발전소</strong><span class="spec"><span>252 kW · 약 504평</span><em class="earn">+ 매달 약 580만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/tmc.webp" alt="함안 티엠시발전소 지붕에 설치된 태양광 패널"><figcaption><strong>함안 티엠시발전소</strong><span class="spec"><span>200 kW · 약 400평</span><em class="earn">+ 매달 약 460만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gaon.webp" alt="천안 가온발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 가온발전소</strong><span class="spec"><span>142 kW · 약 284평</span><em class="earn">+ 매달 약 327만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/sugang.webp" alt="대구 수강발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 수강발전소</strong><span class="spec"><span>364 kW · 약 728평</span><em class="earn">+ 매달 약 837만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/daeyeong.webp" alt="광주 대영디자인발전소 지붕에 설치된 태양광 패널"><figcaption><strong>광주 대영디자인발전소</strong><span class="spec"><span>186 kW · 약 372평</span><em class="earn">+ 매달 약 428만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/seojin.webp" alt="이천 서진발전소 지붕에 설치된 태양광 패널"><figcaption><strong>이천 서진발전소</strong><span class="spec"><span>142 kW · 약 284평</span><em class="earn">+ 매달 약 327만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/pyeonghwa.webp" alt="칠곡 평화발전소 지붕에 설치된 태양광 패널"><figcaption><strong>칠곡 평화발전소</strong><span class="spec"><span>127 kW · 약 254평</span><em class="earn">+ 매달 약 292만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/riri.webp" alt="경산 리리발전소 지붕에 설치된 태양광 패널"><figcaption><strong>경산 리리발전소</strong><span class="spec"><span>130 kW · 약 260평</span><em class="earn">+ 매달 약 299만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/dongwoo.webp" alt="충주 동우발전소 지붕에 설치된 태양광 패널"><figcaption><strong>충주 동우발전소</strong><span class="spec"><span>257 kW · 약 514평</span><em class="earn">+ 매달 약 591만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gail.webp" alt="음성 가일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>음성 가일발전소</strong><span class="spec"><span>250 kW · 약 500평</span><em class="earn">+ 매달 약 575만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/dandae.webp" alt="화성 단대발전소 지붕에 설치된 태양광 패널"><figcaption><strong>화성 단대발전소</strong><span class="spec"><span>200 kW · 약 400평</span><em class="earn">+ 매달 약 460만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/boram.webp" alt="청주 보람발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 보람발전소</strong><span class="spec"><span>356 kW · 약 712평</span><em class="earn">+ 매달 약 819만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/nomigyeong.webp" alt="김해 노미경발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김해 노미경발전소</strong><span class="spec"><span>149 kW · 약 298평</span><em class="earn">+ 매달 약 343만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/goryeo.webp" alt="청주 고려발전소 지붕에 설치된 태양광 패널"><figcaption><strong>청주 고려발전소</strong><span class="spec"><span>356 kW · 약 712평</span><em class="earn">+ 매달 약 819만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gukje-health.webp" alt="아산 국제탑헬스케어발전소 지붕에 설치된 태양광 패널"><figcaption><strong>아산 국제탑헬스케어발전소</strong><span class="spec"><span>239 kW · 약 478평</span><em class="earn">+ 매달 약 550만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/daeseong-solar.webp" alt="대구 대성솔라발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 대성솔라발전소</strong><span class="spec"><span>465 kW · 약 930평</span><em class="earn">+ 매달 약 1,070만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/woojin.webp" alt="김해 우진기업발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김해 우진기업발전소</strong><span class="spec"><span>174 kW · 약 348평</span><em class="earn">+ 매달 약 400만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/thegood.webp" alt="진천 더굿도어발전소 지붕에 설치된 태양광 패널"><figcaption><strong>진천 더굿도어발전소</strong><span class="spec"><span>209 kW · 약 418평</span><em class="earn">+ 매달 약 481만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/hanguk-fuji.webp" alt="천안 한국후지발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 한국후지발전소</strong><span class="spec"><span>443 kW · 약 886평</span><em class="earn">+ 매달 약 1,019만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/myeongil.webp" alt="대구 명일발전소 지붕에 설치된 태양광 패널"><figcaption><strong>대구 명일발전소</strong><span class="spec"><span>567 kW · 약 1134평</span><em class="earn">+ 매달 약 1,304만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/kai.webp" alt="공주 케이아이발전소 지붕에 설치된 태양광 패널"><figcaption><strong>공주 케이아이발전소</strong><span class="spec"><span>298 kW · 약 596평</span><em class="earn">+ 매달 약 685만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/sirye.webp" alt="울산 시례한우농장발전소 지붕에 설치된 태양광 패널"><figcaption><strong>울산 시례한우농장발전소</strong><span class="spec"><span>234 kW · 약 468평</span><em class="earn">+ 매달 약 538만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/deokcheon.webp" alt="울산 덕천웅촌공장발전소 지붕에 설치된 태양광 패널"><figcaption><strong>울산 덕천웅촌공장발전소</strong><span class="spec"><span>300 kW · 약 600평</span><em class="earn">+ 매달 약 690만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gana.webp" alt="남양주 가나엔지니어링발전소 지붕에 설치된 태양광 패널"><figcaption><strong>남양주 가나엔지니어링발전소</strong><span class="spec"><span>168 kW · 약 336평</span><em class="earn">+ 매달 약 386만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/hana.webp" alt="구미 하나발전소 지붕에 설치된 태양광 패널"><figcaption><strong>구미 하나발전소</strong><span class="spec"><span>212 kW · 약 424평</span><em class="earn">+ 매달 약 488만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/hwasin.webp" alt="창원 화신정밀발전소 지붕에 설치된 태양광 패널"><figcaption><strong>창원 화신정밀발전소</strong><span class="spec"><span>373 kW · 약 746평</span><em class="earn">+ 매달 약 858만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/gukje-lifra.webp" alt="천안 국제리프라텍발전소 지붕에 설치된 태양광 패널"><figcaption><strong>천안 국제리프라텍발전소</strong><span class="spec"><span>500 kW · 약 1000평</span><em class="earn">+ 매달 약 1,150만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/saessak.webp" alt="이천 새싹발전소 지붕에 설치된 태양광 패널"><figcaption><strong>이천 새싹발전소</strong><span class="spec"><span>287 kW · 약 574평</span><em class="earn">+ 매달 약 660만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/jeongho.webp" alt="구미 정호발전소 지붕에 설치된 태양광 패널"><figcaption><strong>구미 정호발전소</strong><span class="spec"><span>440 kW · 약 880평</span><em class="earn">+ 매달 약 1,012만원 수익 예상</em></span></figcaption></figure>
+<figure><img loading="lazy" src="assets/woojoo.webp" alt="김천 우주발전소 지붕에 설치된 태양광 패널"><figcaption><strong>김천 우주발전소</strong><span class="spec"><span>358 kW · 약 716평</span><em class="earn">+ 매달 약 823만원 수익 예상</em></span></figcaption></figure>
 </div>
 </details>
-<p class="credit">평수는 지붕형 태양광 100 kW당 약 200평을 기준으로 환산한 예상 지붕 면적입니다. 실제 면적은 현장마다 다를 수 있습니다.</p>
+<p class="credit">평수는 지붕형 태양광 100 kW당 약 200평을 기준으로 환산한 예상 지붕 면적입니다. 실제 면적은 현장마다 다를 수 있습니다. 월 수익은 100 kW당 약 230만원 기준 예상치이며 지역·일사량·계약 조건에 따라 달라질 수 있습니다.</p>
 <p class="credit">자료 출처 · ㈜중부발전·㈜남부발전 시공 사례집</p>
 </section>
 <section aria-labelledby="location">
