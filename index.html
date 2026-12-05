@@ -75,19 +75,30 @@ nav a:hover,.location a:hover { text-decoration: underline; }
 .fixed-call { position: fixed; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; background: #ffca43; color: #142337; font-weight: 750; font-size: 1.05rem; text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.18); }
 .fixed-call:hover { background: #ffda78; }
 .fixed-call:focus-visible { outline: 3px solid #10253c; outline-offset: -3px; }
+.hero-cta { font-size: 1.15rem; min-height: 58px; gap: 6px; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(255,202,67,.45); animation: pulse 2s ease-in-out infinite; }
+.cta-sub { margin: 10px 0 0; font-size: .85rem; color: #ffe39a; }
+.ring { display: inline-block; animation: ring 1.6s ease-in-out infinite; transform-origin: 50% 60%; }
+.arrow { margin-left: 4px; }
+.mid-cta { margin-top: clamp(32px,5vw,56px); padding: 24px; border-radius: 16px; background: linear-gradient(115deg,#10253c,#111d30); color: white; text-align: center; display: grid; gap: 8px; justify-items: center; }
+.mid-cta strong { font-size: clamp(1.2rem,3.4vw,1.6rem); letter-spacing: -.04em; }
+.mid-cta span { color: #cfd9e4; font-size: .92rem; }
+.mid-cta .call { margin-top: 8px; width: min(100%,360px); }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+@keyframes ring { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(-14deg); } 20%,40% { transform: rotate(14deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-cta, .ring { animation: none; } }
 .fixed-call.top { top: 0; }
 .fixed-call.bottom { bottom: 0; padding-bottom: env(safe-area-inset-bottom); }
 body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom)); }
 </style>
 </head>
 <body>
-<a class="fixed-call top" href="tel:15220533" aria-label="1522-0533으로 전화 상담">📞 전화 상담 1522-0533</a>
+<a class="fixed-call top" href="tel:15220533" aria-label="1522-0533으로 전화 상담"><span class="ring">📞</span> 터치 한 번, 무료 상담 1522-0533</a>
 <main>
 <a class="banner" href="tel:15220533" aria-label="1522-0533 무료상담 전화걸기"><img src="assets/banner.webp" width="2061" height="763" alt="K파워솔라 공장 지붕 태양광 무료상담 1522-0533"></a>
 <header>
 <img class="logo" src="assets/logo.webp" alt="K POWER SOLA">
 <div><h1>태양광 시공 상담</h1><p class="number">1522-0533</p>
-<a class="call" href="tel:15220533" aria-label="1522-0533으로 전화상담">전화상담</a></div>
+<a class="call hero-cta" href="tel:15220533" aria-label="1522-0533으로 무료 상담 전화하기"><span class="ring">📞</span> 지금 무료 상담 전화하기</a><p class="cta-sub">👆 누르면 바로 연결 · 24시간 · 우리 지붕 예상 수익 무료 안내</p></div>
 </header>
 <div class="profit"><strong>지붕 200평 · 약 100kW 설치 시<br><em>매달 약 230만원</em> 수익 창출!</strong><small>100kW 기준 예상 수익이며,<br>지역·일사량·계약 조건에 따라 달라질 수 있습니다.</small></div>
 <section aria-labelledby="types">
@@ -97,19 +108,19 @@ body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom
 <details><summary><span class="tag">인기</span><strong>정책자금형</strong><span>자부담 20%로 내 발전소</span></summary>
 <ul><li>정책자금 융자 <b>최대 80%</b>, 자부담 <b>20%</b></li><li><b>5년 거치 · 10년 상환</b></li><li>상환 후 남은 발전기간의 수익은 모두 사업주 몫</li></ul>
 <div class="example"><p>예시 · 지붕 약 200평(100kW)일 때</p><ul><li>발전수익 <b>매달 약 230만원</b> (연 약 2,800만원) 예상</li><li>설치비의 <b>20%만 자부담</b>, 나머지는 정책자금 융자</li></ul><small>지붕 면적·설치 용량에 따라 금액이 달라집니다.</small></div>
-<a class="call" href="tel:15220533">정책자금형 전화 상담</a></details>
+<a class="call" href="tel:15220533">📞 정책자금형 조건 지금 물어보기</a></details>
 <details><summary><strong>전액지원형</strong><span>설치비 0원, 발전수익으로 상환</span></summary>
 <ul><li>초기 설치비 부담 없이 시작, <b>발전수익으로 투자비 상환</b></li><li>상환 후 남은 발전기간 동안 추가 수익 기대</li></ul>
 <div class="example"><p>예시 · 지붕 약 200평(100kW)일 때</p><ul><li>발전수익 <b>연 약 2,800만원</b> 예상</li><li>약 <b>7년</b> 내 전액 상환 목표 (조건이 좋으면 5~6년)</li><li>상환 후 연 약 2,800만원 수익은 사업주 몫</li></ul><small>지붕 면적·설치 용량에 따라 금액이 달라집니다.</small></div>
-<a class="call" href="tel:15220533">전액지원형 전화 상담</a></details>
+<a class="call" href="tel:15220533">📞 전액지원형 조건 지금 물어보기</a></details>
 <details><summary><strong>전액투자형</strong><span>회사가 먼저 투자해 준공</span></summary>
 <ul><li>케이파워솔라가 <b>전액 투자</b>해 태양광 시설 준공</li><li>준공 후 태양광 시설 담보로 <b>제1금융권 대출</b> 진행</li><li><b>5년 거치 · 20년 상환</b></li></ul>
 <div class="example"><p>예시 · 지붕 약 200평(100kW)일 때</p><ul><li>발전수익 <b>매달 약 230만원</b> (연 약 2,800만원) 예상</li><li>준공 전 <b>사업주 투자금 0원</b></li></ul><small>지붕 면적·설치 용량에 따라 금액이 달라집니다.</small></div>
-<a class="call" href="tel:15220533">전액투자형 전화 상담</a></details>
+<a class="call" href="tel:15220533">📞 전액투자형 조건 지금 물어보기</a></details>
 <details><summary><strong>전액임대형</strong><span>지붕만 빌려주고 목돈 먼저 (목돈 선지급형)</span></summary>
 <ul><li><b>투자비 0원</b>, 건물 지붕만 임대</li><li>5년치 임대료를 <b>목돈으로 먼저 지급</b> (서류 접수 후 약 2개월)</li><li>설치부터 유지관리까지 케이파워솔라 책임</li></ul>
 <div class="example"><p>예시 · 지붕 약 200평(100kW)일 때</p><ul><li>선지급 임대료 <b>2,500만원</b></li><li>6년차부터 15년간 <b>매년 500만원</b> (총 7,500만원)</li><li>20년 임대료 <b>총 1억원</b>, 이후에도 수익 지속</li></ul><small>지붕 면적·설치 용량에 따라 금액이 달라집니다.</small></div>
-<a class="call" href="tel:15220533">전액임대형 전화 상담</a></details>
+<a class="call" href="tel:15220533">📞 전액임대형 조건 지금 물어보기</a></details>
 </div>
 <p class="credit">수익·상환 기간은 예상치이며 지역·일사량·시공방법에 따라 달라질 수 있습니다.</p>
 </section>
@@ -166,6 +177,7 @@ body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom
 <p class="credit">평수는 지붕형 태양광 100 kW당 약 200평을 기준으로 환산한 예상 지붕 면적입니다. 실제 면적은 현장마다 다를 수 있습니다. 월 수익은 100 kW당 약 230만원 기준 예상치이며 지역·일사량·계약 조건에 따라 달라질 수 있습니다.</p>
 <p class="credit">자료 출처 · ㈜중부발전·㈜남부발전 시공 사례집</p>
 </section>
+<div class="mid-cta"><strong>우리 공장 지붕은 얼마나 벌 수 있을까?</strong><span>주소와 지붕 평수만 알려주시면 전화로 바로 계산해 드려요.</span><a class="call hero-cta" href="tel:15220533"><span class="ring">📞</span> 무료로 내 수익 확인하기</a></div>
 <section aria-labelledby="location">
 <h2 id="location">본사 위치</h2>
 <iframe title="정읍 본사 주변 지도" loading="lazy" style="width:100%;height:300px;border:0;border-radius:12px" src="https://maps.google.com/maps?q=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%95%EC%9D%8D%EC%8B%9C%20%EC%84%9C%EB%B6%80%EC%82%B0%EC%97%85%EB%8F%84%EB%A1%9C%20308&amp;hl=ko&amp;z=17&amp;output=embed"></iframe>
@@ -179,7 +191,7 @@ body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom
 </nav>
 <footer class="biz">주식회사 케이파워솔라 · 사업자등록번호 869-88-03480 · <a href="/stats.html" rel="nofollow" style="color:inherit">관리자</a></footer>
 </main>
-<a class="fixed-call bottom" href="tel:15220533" aria-label="1522-0533으로 전화 상담">📞 전화 상담 1522-0533</a>
+<a class="fixed-call bottom" href="tel:15220533" aria-label="1522-0533으로 전화 상담"><span class="ring">📞</span> 지금 전화하고 예상 수익 듣기 <b class="arrow">→</b></a>
 <script>
 (function () {
   var send = function (e) {
