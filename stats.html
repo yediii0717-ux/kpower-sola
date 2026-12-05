@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>K파워솔라 | 일자별 방문·전화 집계</title>
+<style>
+body { margin: 0; background: #f5f7f9; color: #14253a; font: 1rem/1.5 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+main { max-width: 640px; margin: auto; padding: 24px 16px; }
+h1 { font-size: 1.3rem; margin: 0 0 16px; }
+.cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 20px; }
+.card { background: white; border: 1px solid #dce2e7; border-radius: 12px; padding: 14px; text-align: center; }
+.card b { display: block; font-size: 1.6rem; }
+.card span { color: #5b6b7b; font-size: .85rem; }
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; }
+th, td { padding: 10px 12px; border-bottom: 1px solid #e5ebf1; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { background: #10253c; color: white; font-weight: 650; }
+.note { color: #5b6b7b; font-size: .8rem; margin-top: 12px; }
+button { margin-bottom: 12px; padding: 8px 14px; border: 1px solid #a9b9c7; border-radius: 8px; background: white; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<h1>일자별 방문 · 전화 연결 집계</h1>
+<div class="cards">
+ <div class="card"><b id="tv">-</b><span>누적 방문</span></div>
+ <div class="card"><b id="tc">-</b><span>누적 전화 연결</span></div>
+ <div class="card"><b id="cr">-</b><span>방문 대비 전화율</span></div>
+</div>
+<button id="csv" type="button">CSV 다운로드</button>
+<table>
+ <thead><tr><th>날짜</th><th>방문</th><th>전화 연결</th><th>전화율</th></tr></thead>
+ <tbody id="rows"><tr><td colspan="4">불러오는 중…</td></tr></tbody>
+</table>
+<p class="note">방문: 같은 기기에서 하루 1회만 집계 · 전화 연결: 홈페이지의 전화 버튼을 누른 횟수(실제 통화 성사 여부는 아님) · 날짜는 한국시간 기준</p>
+</main>
+<script>
+const pct = (c, v) => v ? (c / v * 100).toFixed(1) + '%' : '-';
+let data = null;
+fetch('/api/track').then(r => r.json()).then(d => {
+  data = d;
+  const rows = document.getElementById('rows');
+  if (!d.ready) { rows.innerHTML = '<tr><td colspan="4">집계 저장소가 아직 연결되지 않았습니다.</td></tr>'; return; }
+  document.getElementById('tv').textContent = d.total.visit.toLocaleString();
+  document.getElementById('tc').textContent = d.total.call.toLocaleString();
+  document.getElementById('cr').textContent = pct(d.total.call, d.total.visit);
+  rows.innerHTML = d.daily.length ? d.daily.map(x =>
+    `<tr><td>${x.date}</td><td>${x.visit}</td><td>${x.call}</td><td>${pct(x.call, x.visit)}</td></tr>`).join('')
+    : '<tr><td colspan="4">아직 기록이 없습니다.</td></tr>';
+}).catch(() => { document.getElementById('rows').innerHTML = '<tr><td colspan="4">불러오기 실패</td></tr>'; });
+document.getElementById('csv').onclick = () => {
+  if (!data || !data.ready) return;
+  const csv = '날짜,방문,전화연결\n' + data.daily.map(x => `${x.date},${x.visit},${x.call}`).join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv' }));
+  a.download = 'kpowersola_stats.csv'; a.click();
+};
+</script>
+</body>
+</html>

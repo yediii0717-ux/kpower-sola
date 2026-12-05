@@ -52,9 +52,18 @@ nav a:hover,.location a:hover { text-decoration: underline; }
 .banner { display: block; margin: 0 0 20px; }
 .banner img { display: block; width: 100%; height: auto; }
 .biz { margin-top: 40px; text-align: center; color: #a3afba; font-size: .75rem; }
+.fixed-call { position: fixed; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; background: #ffca43; color: #142337; font-weight: 750; font-size: 1.05rem; text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+.fixed-call:hover { background: #ffda78; }
+.fixed-call:focus-visible { outline: 3px solid #10253c; outline-offset: -3px; }
+.fixed-call.top { top: 0; }
+.fixed-call.bottom { bottom: 0; padding-bottom: env(safe-area-inset-bottom); }
+body { padding-top: 52px; padding-bottom: calc(52px + env(safe-area-inset-bottom)); }
+.stats { margin-top: 6px; text-align: center; color: #a3afba; font-size: .75rem; }
+.stats a { color: inherit; }
 </style>
 </head>
 <body>
+<a class="fixed-call top" href="tel:15220533" aria-label="1522-0533으로 전화 상담">📞 전화 상담 1522-0533</a>
 <main>
 <a class="banner" href="tel:15220533" aria-label="1522-0533 무료상담 전화걸기"><img src="assets/banner.webp" width="2061" height="763" alt="K파워솔라 공장 지붕 태양광 무료상담 1522-0533"></a>
 <header>
@@ -128,6 +137,34 @@ nav a:hover,.location a:hover { text-decoration: underline; }
 <a href="https://www.youtube.com/channel/UCTL4aKojqiaVRkeD3FhfiSQ">유튜브</a>
 </nav>
 <footer class="biz">주식회사 케이파워솔라 · 사업자등록번호 869-88-03480</footer>
+<p class="stats" id="stats" hidden>누적 방문 <b id="sv">0</b> · 홈페이지 전화 연결 <b id="sc">0</b> · <a href="/stats.html">일자별 보기</a></p>
 </main>
+<a class="fixed-call bottom" href="tel:15220533" aria-label="1522-0533으로 전화 상담">📞 전화 상담 1522-0533</a>
+<script>
+(function () {
+  var send = function (e) {
+    var url = '/api/track?e=' + e;
+    if (navigator.sendBeacon) navigator.sendBeacon(url);
+    else fetch(url, { method: 'POST', keepalive: true });
+  };
+  // 방문: 같은 기기에서 하루 1회
+  try {
+    var today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    if (localStorage.getItem('kps_visit') !== today) { send('visit'); localStorage.setItem('kps_visit', today); }
+  } catch (err) { send('visit'); }
+  // 전화 버튼 클릭
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="tel:"]');
+    if (a) send('call');
+  });
+  // 하단 누적 표시
+  fetch('/api/track', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    if (!d.ready) return;
+    document.getElementById('sv').textContent = d.total.visit.toLocaleString();
+    document.getElementById('sc').textContent = d.total.call.toLocaleString();
+    document.getElementById('stats').hidden = false;
+  }).catch(function () {});
+})();
+</script>
 </body>
 </html>
